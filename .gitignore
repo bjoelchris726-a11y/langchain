@@ -103,6 +103,7 @@ Thumbs.db
 # dotenv / secrets
 .env
 .env.*
+!.env.example
 .secrets/
 credentials.json
 google-credentials.json
